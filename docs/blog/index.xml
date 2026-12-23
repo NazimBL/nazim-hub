@@ -106,7 +106,7 @@
   <category>research</category>
   <guid>https://nazimbl.github.io/nazim-hub/blog/2026-11-21-digital-twins/</guid>
   <pubDate>Sat, 21 Nov 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-11-21-digital-twins/thumbnail.png" medium="image" type="image/png" height="80" width="144"/>
+  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-11-21-digital-twins/card.jpg" medium="image" type="image/jpeg" height="80" width="144"/>
 </item>
 <item>
   <title>I Optimised Everything for Three Years. But all I had to fix was Bedtime.</title>
@@ -227,7 +227,7 @@
   <category>research</category>
   <guid>https://nazimbl.github.io/nazim-hub/blog/2026-09-01--it-was-bedtime/</guid>
   <pubDate>Tue, 01 Sep 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-09-01--it-was-bedtime/thumbnail.png" medium="image" type="image/png" height="80" width="144"/>
+  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-09-01--it-was-bedtime/card.jpg" medium="image" type="image/jpeg" height="80" width="144"/>
 </item>
 <item>
   <title>My AI Setup: A Second Brain That Reads Like a Repo</title>
@@ -283,7 +283,7 @@
   <category>agents</category>
   <guid>https://nazimbl.github.io/nazim-hub/blog/2026-06-07-my-llm-as-an-os-setup/</guid>
   <pubDate>Sun, 07 Jun 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-06-07-my-llm-as-an-os-setup/thumbnail.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-06-07-my-llm-as-an-os-setup/card.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
   <title>Scholar Agent Room: multi-agent room for scientific brainstorming</title>
@@ -351,7 +351,7 @@
   <category>coding</category>
   <guid>https://nazimbl.github.io/nazim-hub/blog/2026-02-06-scholar-agent-room/</guid>
   <pubDate>Fri, 06 Feb 2026 05:00:00 GMT</pubDate>
-  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-02-06-scholar-agent-room/thumnail.png" medium="image" type="image/png" height="79" width="144"/>
+  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2026-02-06-scholar-agent-room/card.jpg" medium="image" type="image/jpeg" height="79" width="144"/>
 </item>
 <item>
   <title>My thoughts on AI and Agent Coding tools</title>
@@ -411,7 +411,7 @@
   <category>agents</category>
   <guid>https://nazimbl.github.io/nazim-hub/blog/2025-12-30-my thoughts on AI and Agent Coding tools/</guid>
   <pubDate>Tue, 30 Dec 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2025-12-30-my thoughts on AI and Agent Coding tools/figure.png" medium="image" type="image/png" height="79" width="144"/>
+  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2025-12-30-my thoughts on AI and Agent Coding tools/card.jpg" medium="image" type="image/jpeg" height="79" width="144"/>
 </item>
 <item>
   <title>Hello, world</title>
@@ -431,7 +431,7 @@
   <category>updates</category>
   <guid>https://nazimbl.github.io/nazim-hub/blog/2025-11-11-stay-tuned/</guid>
   <pubDate>Tue, 11 Nov 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2025-11-11-stay-tuned/thumbnail.png" medium="image" type="image/png" height="79" width="144"/>
+  <media:content url="https://nazimbl.github.io/nazim-hub/blog/2025-11-11-stay-tuned/card.jpg" medium="image" type="image/jpeg" height="79" width="144"/>
 </item>
 </channel>
 </rss>

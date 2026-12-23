@@ -3,7 +3,8 @@ title: "My AI Setup: A Second Brain That Reads Like a Repo"
 description: "How I turned a year of scattered Obsidian notes into a compiled, model-agnostic knowledge base that any LLM can read like a repo."
 date: 2026-06-07
 categories: [ai, agents]
-image: thumbnail.jpg
+image: card.jpg
+image-alt: "Laptop linked to a network of notes and AI agents, titled Second Brain"
 draft: false
 ---
 

@@ -3,6 +3,12 @@ title: "Immersive VR Rehabilitation for Multiple Sclerosis"
 
 page-layout: full
 toc: false
+image: ../../images/projects/card-vr.jpg
+image-alt: "Participant wearing a VR headset and motion sensors on both arms"
+open-graph:
+  description: "Concept and research plan for bimanual Virtual Reality rehabilitation in Multiple Sclerosis."
+twitter-card:
+  description: "Concept and research plan for bimanual Virtual Reality rehabilitation in Multiple Sclerosis."
 ---
 
 ## Overview

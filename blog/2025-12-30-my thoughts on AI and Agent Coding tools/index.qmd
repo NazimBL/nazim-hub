@@ -3,7 +3,8 @@ title: "My thoughts on AI and Agent Coding tools"
 description: "Thoughts on the rapid refactoring of programming by AI agents, new workflows, and list of the environments I will start 2026 with !"
 date: 2025-12-30
 categories: [ai, coding, agents]
-image: figure.png
+image: card.jpg
+image-alt: "Developer in smart glasses working with AI coding tools, titled 2026"
 draft: false
 ---
 

@@ -3,7 +3,8 @@ title: "I Optimised Everything for Three Years. But all I had to fix was Bedtime
 description: "Supplements, stimulants, gym routine, sleep hygiene, I measured all of it against three years of my own wearable data. The biggest effect was a variable I had never looked at."
 date: 2026-09-01
 categories: [wearables, sleep, statistics, research]
-image: thumbnail.png
+image: card.jpg
+image-alt: "Glowing clock on a wearable band, titled It Was Bedtime"
 draft: false
 ---
 

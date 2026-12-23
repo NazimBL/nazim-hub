@@ -3,6 +3,12 @@ title: "MotifXplorer – Genomic Peak Analysis Web Tool"
 
 page-layout: full
 toc: false
+image: ../../images/projects/card-motif.jpg
+image-alt: "Screenshot of the MotifXplorer genomic peak analysis web tool"
+open-graph:
+  description: "MotifXplorer is a package and web platform for ML-based transcription factor binding prediction and motif exploration from ChIP-seq."
+twitter-card:
+  description: "MotifXplorer is a package and web platform for ML-based transcription factor binding prediction and motif exploration from ChIP-seq."
 ---
 
 ## Overview

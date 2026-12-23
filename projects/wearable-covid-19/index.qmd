@@ -3,6 +3,12 @@ title: "Early Detection of COVID-19 Using Wearable Device Data"
 
 page-layout: full
 toc: false
+image: ../../images/projects/card-covid.jpg
+image-alt: "Illustration of heart rate relative to steps rising in the days before COVID-19 symptoms"
+open-graph:
+  description: "Using consumer wearables to predict COVID-19 before symptoms appear."
+twitter-card:
+  description: "Using consumer wearables to predict COVID-19 before symptoms appear."
 ---
 
 ## Overview

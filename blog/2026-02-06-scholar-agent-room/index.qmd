@@ -3,7 +3,8 @@ title: "Scholar Agent Room: multi-agent room for scientific brainstorming"
 description: "Exploring the power of multi-agent collaboration for scientific research with AutoGen and a custom secure architecture."
 date: 2026-02-06
 categories: [ai, agents, autogen, coding]
-image: thumnail.png
+image: card.jpg
+image-alt: "Four AI agents around a table reviewing a grant proposal"
 draft: false
 ---
 

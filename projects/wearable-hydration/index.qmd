@@ -1,6 +1,11 @@
 ---
 title: "Towards wearable, non-invasive and real-time hydration tracking"
-image: hydrotrack.jpg
+image: ../../images/projects/card-hydration.jpg
+image-alt: "Prototype hydration wristband with a green light, worn next to a laptop showing code"
+open-graph:
+  description: "Developing a wrist-band for non-invasive and real-time hydration tracking. This is a continuation of my 2nd Masters."
+twitter-card:
+  description: "Developing a wrist-band for non-invasive and real-time hydration tracking. This is a continuation of my 2nd Masters."
 ---
 
 ## Overview of the 1st prototype

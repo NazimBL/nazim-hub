@@ -1,7 +1,11 @@
 ---
 title: "Brain-Controlled Robot for Assisting Basic Upper Limb Tasks"
-
-image: ../../img/bci-robot.jpg
+image: ../../images/projects/card-bci.jpg
+image-alt: "EEG headband sending brain signals through a phone and laptop to a robotic arm"
+open-graph:
+  description: "Prototype for a low-cost, portable EEG-based system controlling a robotic arm."
+twitter-card:
+  description: "Prototype for a low-cost, portable EEG-based system controlling a robotic arm."
 ---
 
 This was my first real introduction to BCI and EEG work.  

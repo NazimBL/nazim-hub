@@ -3,7 +3,8 @@ title: "Digital Twins in Clinical Trials"
 description: "A simple explanation, and a real example I'm working on."
 date: 2026-11-21
 categories: [AI, clinical trials, digital twins, research]
-image: thumbnail.png
+image: card.jpg
+image-alt: "A human figure beside its digital twin"
 draft: false
 ---
 

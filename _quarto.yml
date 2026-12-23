@@ -23,6 +23,13 @@ website:
   repo-url: "https://github.com/NazimBL/nazim-hub"
 
   
+  open-graph:
+    description: "Nazim Belabbaci combines electronics, genomics, biomedical data and AI to understand the human body and turn that into real-world health insights."
+    image: images/headshot_2026.png
+  twitter-card:
+    description: "Nazim Belabbaci combines electronics, genomics, biomedical data and AI to understand the human body and turn that into real-world health insights."
+    image: images/headshot_2026.png
+
   search: true
 
   navbar:

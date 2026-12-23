@@ -3,6 +3,12 @@ title: "Three Years of My Own Wearable Data"
 
 page-layout: full
 toc: false
+image: ../../images/projects/card-whoop.jpg
+image-alt: "Three years of daily heart rate variability, resting heart rate and recovery score"
+open-graph:
+  description: "A 1,000-night single-subject analysis of my own Whoop export: what actually moved my sleep, and a result that turned out to be an artifact of a device upgrade rather than a finding."
+twitter-card:
+  description: "A 1,000-night single-subject analysis of my own Whoop export: what actually moved my sleep, and a result that turned out to be an artifact of a device upgrade rather than a finding."
 ---
 
 ## Overview
