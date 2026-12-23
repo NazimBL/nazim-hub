@@ -1,12 +1,14 @@
 ---
 title: "Nazim Belabbaci"
-image: "images/headshot_2026.png"   # make sure this file exists
+image: "images/headshot_headband.jpg"   # make sure this file exists
+image-alt: "Nazim Belabbaci smiling and wearing a headband fitted with electronic sensors"
 execute:
   echo: false
   warning: false
 
 about:
   template: trestles
+  image-shape: round
   links:
     - text: '<i class="ai ai-cv fa-lg"></i>'            # academicons
       href: https://nazimbl.github.io/nazim-hub/cv/cv.pdf
